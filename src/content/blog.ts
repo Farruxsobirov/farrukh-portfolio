@@ -75,6 +75,68 @@ export const blogCopy: Record<Locale, {
 
 export const posts: Post[] = [
   {
+    slug: "logvia-setup-wizard",
+    iso: "2026-12-15",
+    cover: cover("logvia-setup-wizard"),
+    tag: "Logvia 1.5.0",
+    text: {
+      en: {
+        title: "Set up Logvia in a minute with the new setup wizard",
+        description: "Logvia 1.5.0 adds a three-step setup wizard with a live preview of your real login screen: brand colour, popup or page, and Google sign-in.",
+        html: `<p>A login plugin is only useful once it looks like your store and opens where your customers expect it. Until now that meant visiting several settings tabs. Logvia 1.5.0 puts the important choices on one screen and shows the result while you choose.</p>
+<h2>Three short steps</h2>
+<p>After you activate Logvia on a new site, a notice offers <strong>Start setup</strong>. The wizard asks three things:</p>
+<ul>
+<li><strong>Look.</strong> Pick a brand colour from six presets or your own, choose sharp, rounded or soft corners and add a logo. Button text switches between white and dark by itself so it stays readable.</li>
+<li><strong>Sign-in.</strong> Choose a popup over the current page (recommended, the visitor keeps their place and their cart) or a separate login page. Turn registration and the six-digit email code on or off. With WooCommerce you also choose whether Logvia runs on My Account and at checkout.</li>
+<li><strong>Google.</strong> Optional. The wizard shows the redirect URL with a copy button and links to Google Cloud. Paste the Client ID and secret, or skip and do it later.</li>
+</ul>
+<h2>A live preview of your real login screen</h2>
+<p>The right side of the wizard is not a mock-up. It is your own login page, inside your theme, and it changes as you click: the colour, the corners, the logo and the <strong>Continue with Google</strong> button. Switch between <strong>Log in</strong> and <strong>Sign up</strong> to check both screens. Nothing is saved until you press <strong>Finish setup</strong>.</p>
+<p>The last screen lists what is now active and suggests the next steps: the form builder for extra fields such as phone, and spam protection with Cloudflare Turnstile or reCAPTCHA.</p>
+<h2>Already using Logvia?</h2>
+<p>Your settings are not touched and no notice appears. Open the wizard any time from <strong>Settings → Logvia → Setup wizard</strong>; it starts with your current values.</p>
+<p>Update from <strong>Dashboard → Updates</strong>, or install Logvia from <strong>Plugins → Add New</strong>. Logvia 1.5.0 is tested with WordPress 7.2.</p>`,
+      },
+      uz: {
+        title: "Yangi sozlash ustasi bilan Logvia’ni bir daqiqada sozlang",
+        description: "Logvia 1.5.0 uch qadamli sozlash ustasini qo‘shdi: asosiy rang, popup yoki sahifa va Google orqali kirish, haqiqiy login oynangizning jonli ko‘rinishi bilan.",
+        html: `<p>Login plagini do‘koningizga mos ko‘rinsa va mijozlar kutgan joyda ochilsagina foydali bo‘ladi. Shu paytgacha buning uchun bir nechta sozlamalar bo‘limini aylanib chiqish kerak edi. Logvia 1.5.0 eng muhim tanlovlarni bitta ekranga jamladi va tanlayotganingizda natijani ko‘rsatib turadi.</p>
+<h2>Uchta qisqa qadam</h2>
+<p>Logvia’ni yangi saytda faollashtirganingizdan so‘ng <strong>Start setup</strong> tugmasi bilan xabar chiqadi. Usta uchta narsani so‘raydi:</p>
+<ul>
+<li><strong>Ko‘rinish.</strong> Oltita tayyor rangdan birini yoki o‘z rangingizni tanlang, burchaklarni o‘tkir, yumaloq yoki yumshoq qiling va logo qo‘shing. Tugma matni o‘qilishi uchun oq yoki to‘q rangga o‘zi o‘tadi.</li>
+<li><strong>Kirish usuli.</strong> Joriy sahifa ustida ochiladigan popupni (tavsiya qilinadi, mehmon o‘z joyini va savatini yo‘qotmaydi) yoki alohida login sahifasini tanlang. Ro‘yxatdan o‘tishni va olti xonali email kodni yoqing yoki o‘chiring. WooCommerce bo‘lsa, Logvia My Account sahifasida va checkout’da ishlashini ham tanlaysiz.</li>
+<li><strong>Google.</strong> Ixtiyoriy. Usta redirect manzilini nusxalash tugmasi bilan ko‘rsatadi va Google Cloud’ga havola beradi. Client ID va secret’ni joylang yoki keyinroq qilish uchun o‘tkazib yuboring.</li>
+</ul>
+<h2>Haqiqiy login oynangizning jonli ko‘rinishi</h2>
+<p>Ustaning o‘ng tomonidagi rasm maket emas. Bu mavzuingiz ichidagi o‘zingizning login sahifangiz va u har bir bosishda o‘zgaradi: rang, burchaklar, logo va <strong>Continue with Google</strong> tugmasi. Ikkala oynani tekshirish uchun <strong>Log in</strong> va <strong>Sign up</strong> orasida almashing. <strong>Finish setup</strong> tugmasini bosmaguningizcha hech narsa saqlanmaydi.</p>
+<p>Oxirgi ekran nimalar yoqilganini ko‘rsatadi va keyingi qadamlarni taklif qiladi: telefon kabi qo‘shimcha maydonlar uchun form builder va Cloudflare Turnstile yoki reCAPTCHA bilan spamdan himoya.</p>
+<h2>Logvia’dan allaqachon foydalanyapsizmi?</h2>
+<p>Sozlamalaringizga tegilmaydi va xabar chiqmaydi. Ustani istalgan vaqtda <strong>Settings → Logvia → Setup wizard</strong> orqali ochishingiz mumkin; u joriy qiymatlaringiz bilan boshlanadi.</p>
+<p><strong>Dashboard → Updates</strong> orqali yangilang yoki Logvia’ni <strong>Plugins → Add New</strong> orqali o‘rnating. Logvia 1.5.0 WordPress 7.2 da sinovdan o‘tgan.</p>`,
+      },
+      ru: {
+        title: "Настройте Logvia за минуту с новым мастером настройки",
+        description: "В Logvia 1.5.0 появился мастер настройки из трёх шагов с живым превью вашей настоящей страницы входа: цвет бренда, окно или страница и вход через Google.",
+        html: `<p>Плагин входа полезен, только когда он выглядит как ваш магазин и открывается там, где покупатели его ждут. Раньше для этого нужно было пройти несколько вкладок настроек. Logvia 1.5.0 собирает главные решения на одном экране и показывает результат, пока вы выбираете.</p>
+<h2>Три коротких шага</h2>
+<p>После активации Logvia на новом сайте появляется уведомление с кнопкой <strong>Start setup</strong>. Мастер спрашивает о трёх вещах:</p>
+<ul>
+<li><strong>Внешний вид.</strong> Выберите один из шести цветов или свой, острые, скруглённые или мягкие углы и добавьте логотип. Цвет текста на кнопке сам переключается между белым и тёмным, чтобы оставаться читаемым.</li>
+<li><strong>Способ входа.</strong> Всплывающее окно поверх текущей страницы (рекомендуется: посетитель не теряет место на странице и корзину) или отдельная страница входа. Включите или выключите регистрацию и шестизначный код по email. С WooCommerce вы также решаете, работает ли Logvia на странице My Account и при оформлении заказа.</li>
+<li><strong>Google.</strong> По желанию. Мастер показывает адрес перенаправления с кнопкой копирования и ссылку на Google Cloud. Вставьте Client ID и секрет или пропустите шаг и вернитесь к нему позже.</li>
+</ul>
+<h2>Живое превью вашей настоящей страницы входа</h2>
+<p>Справа в мастере не макет, а ваша собственная страница входа внутри вашей темы, и она меняется с каждым щелчком: цвет, углы, логотип и кнопка <strong>Continue with Google</strong>. Переключайтесь между <strong>Log in</strong> и <strong>Sign up</strong>, чтобы проверить оба экрана. Ничего не сохраняется, пока вы не нажмёте <strong>Finish setup</strong>.</p>
+<p>Последний экран показывает, что теперь включено, и подсказывает следующие шаги: конструктор форм для дополнительных полей вроде телефона и защиту от спама через Cloudflare Turnstile или reCAPTCHA.</p>
+<h2>Уже пользуетесь Logvia?</h2>
+<p>Ваши настройки не меняются, и уведомление не появляется. Мастер можно открыть в любой момент через <strong>Настройки → Logvia → Setup wizard</strong>; он начинает с ваших текущих значений.</p>
+<p>Обновитесь в <strong>Консоль → Обновления</strong> или установите Logvia через <strong>Плагины → Добавить новый</strong>. Logvia 1.5.0 проверен на WordPress 7.2.</p>`,
+      },
+    },
+  },
+  {
     slug: "try-logvia-live-preview",
     iso: "2026-11-13",
     cover: cover("try-logvia-live-preview"),

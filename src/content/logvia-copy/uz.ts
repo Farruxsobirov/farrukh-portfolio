@@ -189,6 +189,21 @@ export const uz: LogviaCopy = {
     title: "Yangiliklar.",
     lead: "Har bir versiya va unda nima o‘zgargani. Dashboard → Updates orqali yangilang.",
     releases: {
+      "1.5.0": {
+        title: "Jonli ko‘rinishli sozlash ustasi",
+        notes: [
+          "Uch qadamli sozlash ustasi: asosiy rang, burchaklar va logo; popup yoki sahifa; Google orqali kirish",
+          "Usta haqiqiy login oynangizni ko‘rsatadi va tanlaganingiz sari uni yangilaydi",
+          "Yangi o‘rnatishlarda Start setup xabari chiqadi; mavjud saytlar uni Settings → Logvia → Setup wizard orqali ochadi",
+        ],
+      },
+      "1.4.1": {
+        title: "WordPress 7.2 ga tayyor",
+        notes: [
+          "WordPress 7.2 da sinovdan o‘tdi",
+          "Popup past ekranlarda ixchamroq: butun forma aylantirmasdan sig‘adi",
+        ],
+      },
       "1.4.0": {
         title: "Sozlamalarda Pro imkoniyatlari va Live Preview",
         notes: [

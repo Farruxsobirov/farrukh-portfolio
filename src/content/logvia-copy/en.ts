@@ -195,6 +195,21 @@ export const en = {
     lead: "Every release and what changed in it. Update from Dashboard → Updates.",
     // Keyed by version; versions and dates live in logvia.ts.
     releases: {
+      "1.5.0": {
+        title: "Setup wizard with a live preview",
+        notes: [
+          "A three-step setup wizard: brand colour, corners and logo; popup or page; Google sign-in",
+          "The wizard shows your real login screen and updates it as you choose",
+          "New installs get a Start setup notice; existing sites can open it from Settings → Logvia → Setup wizard",
+        ],
+      },
+      "1.4.1": {
+        title: "Ready for WordPress 7.2",
+        notes: [
+          "Tested with WordPress 7.2",
+          "The popup is more compact on short screens, so the whole form fits without scrolling",
+        ],
+      },
       "1.4.0": {
         title: "Pro features listed in the settings and Live Preview",
         notes: [
